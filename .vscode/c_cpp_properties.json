@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/Users/aya.nakagawa/OrbStack/aaos-build/home/aya_nakagawa/Android16/out/soong/.intermediates/hardware/interfaces/gnss/aidl/android.hardware.gnss-V7-cpp-source/gen/include/android/hardware/gnss",
+
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-arm64"
+            
+        }
+    ],
+    "version": 4
+}
